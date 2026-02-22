@@ -1,0 +1,30 @@
+body,html{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(nissan-pdb-r34-grt_3840x2160_xtrafondos.com.jpg) center center;
+    background-size: cover;
+}
+
+.contenedor{
+    text-align: center;
+    background-color: #f5f5f5;
+    border-radius: 10pxx;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 3500);   
+}
+
+.Boton-redireccion{
+    background-color: #050505;
+    color: #0400ff;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none; 
+}
+.Boton-redireccion:hover{
+    background-color: #16ff01;
+}
